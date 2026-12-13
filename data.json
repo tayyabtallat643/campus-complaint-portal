@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "cb54eab5-ef11-473f-a45f-8fa850e2b73e",
+      "name": "Tayyab Tallat",
+      "email": "tayyabtallat41@gmail.com",
+      "salt": "6deeabd7fff1b0720451c07cfc5e7890",
+      "password": "be9a7d2c2095474e7cd712d1b849a91c759e789f3ef13cbc5af96b2b9366f1b18f4072c1d0cbc0cb4aa1287eabb7d7d7b10176134907e8e0f56fd2c7037a8c77",
+      "role": "admin"
+    },
+    {
+      "id": "f7898dc7-ef33-4fb6-8e08-0921e7860f24",
+      "name": "Ali Student",
+      "email": "tayyabtallat577@gmail.com",
+      "salt": "b7bef22a65853adf76514de9969442de",
+      "password": "087ae84b95505e682f5455bc1d31d5f2173ee03c2de80922fbec98cc6bee3bd094ee51bb88f0e252c3912c63a85edc7a6547c451302871c17483fb307dbed008",
+      "role": "student"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "29531748-4da0-4b87-b6a7-8de07b906dfd",
+      "userId": "f7898dc7-ef33-4fb6-8e08-0921e7860f24",
+      "title": "complain to director UIIT",
+      "description": "water not hot coming",
+      "category": "Hostel",
+      "status": "Pending",
+      "date": "2026-12-13"
+    }
+  ]
+}
